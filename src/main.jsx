@@ -8,10 +8,10 @@ function App() {
       <section className="hero">
         <div className="copy">
           <p className="eyebrow">Preview gerado pelo VibeOps</p>
-          <h1>Do commit ao ambiente testavel em minutos.</h1>
+          <h1>Branch nova, workspace novo, preview isolado.</h1>
           <p className="lead">
-            Esta landing existe para validar o fluxo completo: GitHub App, pipeline proprio,
-            workspace isolado, build e URL publica de preview.
+            Esta alteracao veio de uma branch de trabalho para validar o fluxo real do
+            VibeOps: editar, testar no link novo e depois abrir PR.
           </p>
           <div className="actions">
             <a href="#flow">Ver fluxo</a>

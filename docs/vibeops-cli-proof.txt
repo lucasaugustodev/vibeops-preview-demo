@@ -1,0 +1,2 @@
+Arquivo enviado pelo VibeOps CLI.
+Esse arquivo valida upload e download no workspace.
